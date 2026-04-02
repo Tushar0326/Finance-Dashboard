@@ -72,7 +72,7 @@ npm run dev
 
 ## 🌍 Live Demo
 
-👉 https://your-project-name.vercel.app
+👉 https://finance-dashboard-ivory-two.vercel.app/
 
 ---
 
